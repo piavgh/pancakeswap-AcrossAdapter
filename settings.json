@@ -1,0 +1,42 @@
+{
+	"remappings": [
+		"solmate/=lib/solmate/",
+		"solady/=lib/solady/",
+		"@openzeppelin/=lib/openzeppelin-contracts/",
+		"forge-std/=lib/forge-std/src/",
+		"infinity-universal-router/=lib/infinity-universal-router/",
+		"infinity-periphery/=lib/infinity-universal-router/lib/infinity-periphery/",
+		"infinity-core/=lib/infinity-universal-router/lib/infinity-periphery/lib/infinity-core/",
+		"permit2/=lib/infinity-universal-router/lib/infinity-periphery/lib/permit2/",
+		"ds-test/=lib/solmate/lib/ds-test/src/",
+		"erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+		"forge-gas-snapshot/=lib/pancake-create3-factory/lib/forge-gas-snapshot/src/",
+		"halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+		"openzeppelin-contracts/=lib/openzeppelin-contracts/",
+		"pancake-create3-factory/=lib/pancake-create3-factory/"
+	],
+	"optimizer": {
+		"enabled": true,
+		"runs": 1000000
+	},
+	"metadata": {
+		"useLiteralContent": false,
+		"bytecodeHash": "ipfs",
+		"appendCBOR": true
+	},
+	"outputSelection": {
+		"*": {
+			"*": [
+				"evm.bytecode",
+				"evm.deployedBytecode",
+				"devdoc",
+				"userdoc",
+				"metadata",
+				"abi"
+			]
+		}
+	},
+	"evmVersion": "cancun",
+	"viaIR": true,
+	"libraries": {}
+}
